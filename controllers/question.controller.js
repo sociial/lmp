@@ -15,7 +15,7 @@ const client = new GoogleGenAI({
 
 const generationConfig = {
   max_output_tokens: 65536,
-  thinking_level: "MEDIUM",
+  thinking_level: "medium",
 };
 
 const generateQuestion = async (req, res) => {
