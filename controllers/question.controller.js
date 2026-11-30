@@ -15,7 +15,7 @@ const client = new GoogleGenAI({
 
 const generationConfig = {
   max_output_tokens: 65536,
-  thinking_level: "medium",
+  thinking_level: "MEDIUM",
 };
 
 const generateQuestion = async (req, res) => {
@@ -153,7 +153,7 @@ const generateQuestion = async (req, res) => {
     Return ONLY the JSON. No text before or after.`;
 
     const interaction = await client.interactions.create({
-      model: "gemini-3.8-flash",
+      model: "gemini-4-hydrogen",
       input: prompt,
       generation_config: generationConfig,
       response_format: {
