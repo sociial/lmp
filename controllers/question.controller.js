@@ -342,7 +342,7 @@ const submitTest = async (req, res) => {
     Only return the JSON array, nothing else.`;
 
     const interaction = await client.interactions.create({
-      model: "gemini-3.8-flash",
+      model: "gemini-4-hydrogen",
       input: prompt,
       generation_config: generationConfig,
       response_format: {
