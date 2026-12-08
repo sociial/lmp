@@ -11,7 +11,7 @@
   "author": "shivam",
   "license": "ISC",
   "dependencies": {
-    "@google/genai": "^2.31.0",
+    "@openrouter/sdk": "^1.5.197",
     "cors": "^2.8.5",
     "express": "^5.1.0",
     "jsonwebtoken": "^9.0.2",
